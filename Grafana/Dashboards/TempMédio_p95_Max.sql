@@ -4,7 +4,7 @@ SELECT $__timeGroupAlias(data_inicio, '1m'),
   MAX(tempo_resposta_ms) AS "Máximo"
 FROM transacoes_bancos
 WHERE $__timeFilter(data_inicio)
-  AND banco = 'Maze Bank'
+  AND banco = 'Mazebank'
   AND tempo_resposta_ms IS NOT NULL
 GROUP BY time
 ORDER BY time;
